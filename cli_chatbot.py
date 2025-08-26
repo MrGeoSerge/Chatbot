@@ -13,7 +13,7 @@ def print_banner():
     """Print the application banner."""
     banner = """
     ╔══════════════════════════════════════════════════════════════╗
-    ║                    🤖 ChatGPT Chatbot                        ║
+    ║                    🍕 Pizza Ordering Bot                     ║
     ║                    Command Line Interface                    ║
     ╚══════════════════════════════════════════════════════════════╝
     """
@@ -22,8 +22,15 @@ def print_banner():
 def print_help():
     """Print help information."""
     help_text = """
-    Available commands:
-    - Type your message to chat with the AI
+    🍕 Pizza Ordering Commands:
+    - Type your message to order pizza
+    - "menu" or "show menu" - View our pizza menu
+    - "order" or "place order" - Start a new order
+    - "my order" or "order status" - Check current order
+    - "search [pizza type]" - Search for specific pizzas
+    - "pricing" or "how much" - View pricing information
+    
+    General Commands:
     - /help     - Show this help message
     - /clear    - Clear conversation history
     - /stats    - Show conversation statistics
@@ -63,7 +70,7 @@ def main():
         while True:
             try:
                 # Get user input
-                user_input = input("\n👤 You: ").strip()
+                user_input = input("\n🍕 You: ").strip()
                 
                 # Handle commands
                 if user_input.lower() in ['/quit', '/exit']:
@@ -87,7 +94,7 @@ def main():
                     continue
                 
                 # Get response from chatbot
-                print("\n🤖 Assistant: ", end="", flush=True)
+                print("\n🍕 Assistant: ", end="", flush=True)
                 response = chatbot.get_response(user_input)
                 print(response)
                 

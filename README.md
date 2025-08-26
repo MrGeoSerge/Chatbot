@@ -1,16 +1,17 @@
-# 🤖 ChatGPT Chatbot
+# 🍕 Pizza Ordering Bot
 
-A beautiful and interactive ChatGPT chatbot built with Python, OpenAI API, and Streamlit.
+A beautiful and interactive pizza ordering chatbot built with Python, OpenAI API, and Streamlit.
 
 ## ✨ Features
 
-- **Real-time Chat Interface**: Beautiful web-based chat interface with typing effects
-- **Multiple Model Support**: Choose between GPT-3.5-turbo, GPT-4, and GPT-4-turbo-preview
-- **Customizable Settings**: Adjust temperature, max tokens, and other parameters
-- **Conversation History**: Maintains context throughout the conversation
-- **Error Handling**: Robust error handling for API issues
-- **Responsive Design**: Works great on desktop and mobile devices
-- **Conversation Statistics**: Track message counts and conversation metrics
+- **🍕 Pizza Menu System**: Complete menu with 7 different pizza types across 3 categories
+- **💰 Smart Pricing**: Automatic price calculation with size multipliers and topping costs
+- **📋 Order Management**: Full order tracking with customer details and delivery information
+- **🔍 Pizza Search**: Search pizzas by name, description, or category
+- **🎯 AI-Powered Assistant**: Intelligent conversation for pizza recommendations and customization
+- **📱 Multiple Interfaces**: Web interface (Streamlit) and command-line interface
+- **💳 Order Processing**: Complete order workflow from menu browsing to checkout
+- **📊 Order Tracking**: Real-time order status and delivery estimates
 
 ## 🚀 Quick Start
 

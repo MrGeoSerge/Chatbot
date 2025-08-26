@@ -24,8 +24,22 @@ def main():
     initialize_session_state()
     
     # Header
-    st.title("🤖 " + Config.APP_TITLE)
+    st.title("🍕 " + Config.APP_TITLE)
     st.markdown(Config.APP_DESCRIPTION)
+    
+    # Pizza-specific welcome message
+    st.markdown("""
+    👋 **Welcome to our Pizza Ordering Bot!** 
+    
+    I'm here to help you order delicious pizza. You can:
+    • Ask for the **menu** to see our pizza selection
+    • **Start an order** by saying "order" or "place order"
+    • **Search** for specific pizzas
+    • Ask about **pricing** and **delivery**
+    • Get **recommendations** based on your preferences
+    
+    Just type your message below and let's get started! 🍕
+    """)
     
     # Sidebar
     with st.sidebar:
@@ -89,7 +103,7 @@ def main():
                 st.markdown(message["content"])
         
         # Chat input
-        if prompt := st.chat_input("Type your message here..."):
+        if prompt := st.chat_input("🍕 What would you like to order today?"):
             # Add user message to chat
             st.session_state.messages.append({"role": "user", "content": prompt})
             with st.chat_message("user"):

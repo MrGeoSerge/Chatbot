@@ -14,8 +14,8 @@ class Config:
     TEMPERATURE = float(os.getenv('TEMPERATURE', 0.7))
     
     # Application Configuration
-    APP_TITLE = "ChatGPT Chatbot"
-    APP_DESCRIPTION = "A simple ChatGPT chatbot built with Python and Streamlit"
+    APP_TITLE = "🍕 Pizza Ordering Bot"
+    APP_DESCRIPTION = "An intelligent pizza ordering assistant powered by AI"
     
     @classmethod
     def validate_config(cls):
